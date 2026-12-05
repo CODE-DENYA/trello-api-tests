@@ -1,0 +1,72 @@
+[
+  {
+    "id": "6b13f2f4f9bf20e4a7f4f1f7",
+    "name": "Code Review",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b13f2f49d941c1455331b77",
+    "pos": 140737488322560,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+      "filter": false
+    }
+  },
+  {
+    "id": "6b13f2f49a9d6d6b1353cc3a",
+    "name": "In Progress",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b13f2f49d941c1455331b77",
+    "pos": 140737488338944,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+      "filter": false
+    }
+  },
+  {
+    "id": "6b13f2f49d941c1455331be0",
+    "name": "Нужно сделать",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b13f2f49d941c1455331b77",
+    "pos": 140737488355328,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+      "filter": false
+    }
+  },
+  {
+    "id": "6b13f2f49d941c1455331be1",
+    "name": "В процессе",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b13f2f49d941c1455331b77",
+    "pos": 140737488371712,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+      "filter": false
+    }
+  },
+  {
+    "id": "6b13f2f49d941c1455331be2",
+    "name": "Готово",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b13f2f49d941c1455331b77",
+    "pos": 140737488388096,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+      "filter": false
+    }
+  }
+]
