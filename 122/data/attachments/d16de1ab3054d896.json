@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b15417a58e7534dbfd0c59f",
+  "name": "Code Review",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b154179a9c0b24b75d06dba",
+  "pos": 140737488322560,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
