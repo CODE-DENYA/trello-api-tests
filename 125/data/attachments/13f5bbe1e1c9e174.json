@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b19768ad71f838649df2754",
+  "name": "List to Archive",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b19768ab4e50d19d3838ff5",
+  "pos": 140737488338944,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
