@@ -1,0 +1,12 @@
+{
+  "id": "6b2a457a89adcce169d95388",
+  "name": "List to Archive",
+  "closed": true,
+  "color": null,
+  "idBoard": "6b2a457ac07f69348c33d937",
+  "pos": 140737488338944,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
