@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b30dc41ce25bb7bed4314b7",
+  "name": "Schema Test List",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b30dc41ab8ff428c9e1a806",
+  "pos": 140737488338944,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
