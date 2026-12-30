@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b34d6eb94eace1baca9bb1d",
+  "name": "In Progress",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b34d6ea429cedd9acddbbdd",
+  "pos": 140737488338944,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}

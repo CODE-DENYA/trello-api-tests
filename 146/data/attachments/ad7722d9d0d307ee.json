@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b34d6f3ef34b898cb25b984",
+  "name": "Done",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b34d6f3bf23d0c56f33c619",
+  "pos": 140737488322560,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
