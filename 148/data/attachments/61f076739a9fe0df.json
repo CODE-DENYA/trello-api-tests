@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b377f63d44bf2287903ee57",
+  "name": "List for Checklist",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b377f62b499f905c08e46bd",
+  "pos": 140737488338944,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
