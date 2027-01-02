@@ -1,0 +1,15 @@
+{
+  "limits": {},
+  "id": "6b38c6dd0ccc6eb84300fb47",
+  "name": "To Do",
+  "closed": false,
+  "color": null,
+  "idBoard": "6b38c6dd72e11eb6fe72dc6d",
+  "pos": 140737488338944,
+  "subscribed": false,
+  "softLimit": null,
+  "type": null,
+  "datasource": {
+    "filter": false
+  }
+}
